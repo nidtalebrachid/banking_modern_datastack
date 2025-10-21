@@ -1,0 +1,62 @@
+# GitHub Actions cache
+/.github/.cache
+
+# Docker cache
+docker/logs/
+docker/minio/
+docker/plugins/
+docker/postgres/
+
+# DBT cache
+banking_dbt/.dbt/
+banking_dbt/analyses/
+banking_dbt/logs/
+banking_dbt/macros/
+banking_dbt/seeds/
+banking_dbt/target/
+banking_dbt/tests/
+
+.env
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+docker-compose.override.yml
+logs/
+docker/logs/
+docker/volumes/
+docker/tmp/
+
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Env & local config
+.env
+.env.*
+
+# Build / tool outputs
+dist/
+build/
+.eggs/
+*.egg-info/
+
+# dbt / notebooks
+target/
+dbt_packages/
+*.ipynb_checkpoints/
+
+# Docker runtime artifacts (logs, volumes, tmp)
+docker/logs/
+docker/volumes/
+docker/tmp/

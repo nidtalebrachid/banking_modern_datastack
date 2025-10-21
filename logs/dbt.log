@@ -1,0 +1,71 @@
+[0m11:21:48.511230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025591E7F5E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255941AC3D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255941AC1F0>]}
+
+
+============================== 11:21:48.521635 | 1e620352-3e27-46db-96b2-6243fbb01a47 ==============================
+[0m11:21:48.521635 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:21:48.522604 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'write_json': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'empty': 'None', 'debug': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'profiles_dir': 'C:\\Users\\rachi\\.dbt', 'log_format': 'default', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'log_path': 'logs', 'introspect': 'True', 'invocation_command': 'dbt init banking_dbt', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'use_experimental_parser': 'False'}
+[0m11:21:48.632632 [info ] [MainThread]: A project called banking_dbt already exists here.
+[0m11:21:48.634636 [debug] [MainThread]: Command `dbt init` succeeded at 11:21:48.634636 after 0.32 seconds
+[0m11:21:48.635754 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025591E7F5E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255941AD570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255941AD1E0>]}
+[0m11:21:48.636294 [debug] [MainThread]: Flushing usage events
+[0m11:21:48.892168 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:23:26.459593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6472B9000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6495303A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6495301C0>]}
+
+
+============================== 11:23:26.467633 | 6c8850c3-ad45-4c98-bcd5-66c0afc5665d ==============================
+[0m11:23:26.467633 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:23:26.468590 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'write_json': 'True', 'use_colors': 'True', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\rachi\\.dbt', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt init banking_dbt', 'printer_width': '80', 'target_path': 'None'}
+[0m11:23:26.568587 [info ] [MainThread]: A project called banking_dbt already exists here.
+[0m11:23:26.570589 [debug] [MainThread]: Command `dbt init` succeeded at 11:23:26.570589 after 0.27 seconds
+[0m11:23:26.571640 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6472B9000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B649491840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6494919C0>]}
+[0m11:23:26.572588 [debug] [MainThread]: Flushing usage events
+[0m11:23:26.788653 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:25:54.247073 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FB3ED030>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FD6603A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FD6601C0>]}
+
+
+============================== 11:25:54.252111 | 633a2135-d28a-464f-926a-0813fe8a9ab5 ==============================
+[0m11:25:54.252111 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:25:54.253075 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\rachi\\.dbt', 'log_format': 'default', 'target_path': 'None', 'cache_selected_only': 'False', 'use_colors': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init banking_dbt', 'printer_width': '80', 'write_json': 'True'}
+[0m11:25:54.279470 [debug] [MainThread]: Starter project path: C:\Users\rachi\banking_modern_datastack\.venv\lib\site-packages\dbt\include\starter_project
+[0m11:25:54.320488 [info ] [MainThread]: 
+Your new dbt project "banking_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:25:54.322487 [info ] [MainThread]: Setting up your profile.
+[0m11:33:29.187724 [info ] [MainThread]: Profile banking_dbt written to C:\Users\rachi\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:33:29.190243 [debug] [MainThread]: Command `dbt init` succeeded at 11:33:29.190243 after 455.13 seconds
+[0m11:33:29.192241 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FB3ED030>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FD6603A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221FD660A00>]}
+[0m11:33:29.193232 [debug] [MainThread]: Flushing usage events
+[0m11:33:29.389247 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:33:44.524725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA65248FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA674D03A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA674D01C0>]}
+
+
+============================== 11:33:44.531936 | 6d56563b-28a3-4311-96f9-451f902fc7f0 ==============================
+[0m11:33:44.531936 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m11:33:44.533427 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\rachi\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m11:33:44.572559 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m11:33:44.573647 [info ] [MainThread]: python version: 3.10.4
+[0m11:33:44.574647 [info ] [MainThread]: python path: C:\Users\rachi\banking_modern_datastack\.venv\Scripts\python.exe
+[0m11:33:44.575647 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m11:33:45.772735 [info ] [MainThread]: Using profiles dir at C:\Users\rachi\.dbt
+[0m11:33:45.773732 [info ] [MainThread]: Using profiles.yml file at C:\Users\rachi\.dbt\profiles.yml
+[0m11:33:45.774733 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\rachi\banking_modern_datastack\dbt_project.yml
+[0m11:33:45.775887 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m11:33:45.778886 [debug] [MainThread]: Command `dbt debug` failed at 11:33:45.777892 after 1.47 seconds
+[0m11:33:45.780265 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA65248FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA674C3DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BA66C494B0>]}
+[0m11:33:45.782267 [debug] [MainThread]: Flushing usage events
+[0m11:33:45.937284 [debug] [MainThread]: An error was encountered while trying to flush usage events
