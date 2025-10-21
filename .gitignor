@@ -59,4 +59,5 @@ dbt_packages/
 # Docker runtime artifacts (logs, volumes, tmp)
 docker/logs/
 docker/volumes/
-docker/tmp/
+docker/tmp/git 
+logs

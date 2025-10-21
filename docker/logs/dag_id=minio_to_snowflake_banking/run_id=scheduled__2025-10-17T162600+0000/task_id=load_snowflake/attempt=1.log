@@ -1,0 +1,67 @@
+[2025-10-17T16:27:14.695+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-17T16:27:14.744+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-17T16:26:00+00:00 [queued]>
+[2025-10-17T16:27:14.757+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-17T16:26:00+00:00 [queued]>
+[2025-10-17T16:27:14.758+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-17T16:27:14.775+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load_snowflake> on 2025-10-17 16:26:00+00:00
+[2025-10-17T16:27:14.787+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'minio_to_snowflake_banking', 'load_snowflake', 'scheduled__2025-10-17T16:26:00+00:00', '--job-id', '218', '--raw', '--subdir', 'DAGS_FOLDER/minio_to_snowflake_dag.py', '--cfg-path', '/tmp/tmplnzx14fi']
+[2025-10-17T16:27:14.792+0000] {standard_task_runner.py:91} INFO - Job 218: Subtask load_snowflake
+[2025-10-17T16:27:14.792+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=16742) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-17T16:27:14.793+0000] {standard_task_runner.py:64} INFO - Started process 16752 to run task
+[2025-10-17T16:27:14.888+0000] {task_command.py:426} INFO - Running <TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-17T16:26:00+00:00 [running]> on host 00347d7e7df4
+[2025-10-17T16:27:15.078+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='minio_to_snowflake_banking' AIRFLOW_CTX_TASK_ID='load_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2025-10-17T16:26:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-17T16:26:00+00:00'
+[2025-10-17T16:27:15.080+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-17T16:27:15.127+0000] {connection.py:521} INFO - Snowflake Connector for Python Version: 3.18.0, Python Version: 3.12.4, Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[2025-10-17T16:27:15.130+0000] {connection.py:1464} INFO - Connecting to GLOBAL Snowflake domain
+[2025-10-17T16:27:17.192+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/customers_175650597853.parquet -> @customers stage
+[2025-10-17T16:27:17.654+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/customers_175650733526.parquet -> @customers stage
+[2025-10-17T16:27:17.975+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/customers_175650839251.parquet -> @customers stage
+[2025-10-17T16:27:18.054+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/customers_175650949394.parquet -> @customers stage
+[2025-10-17T16:27:18.126+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/customers_175651051567.parquet -> @customers stage
+[2025-10-17T16:27:18.406+0000] {logging_mixin.py:188} INFO - Data loaded into customers
+[2025-10-17T16:27:18.481+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652208095.parquet -> @accounts stage
+[2025-10-17T16:27:18.563+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652303611.parquet -> @accounts stage
+[2025-10-17T16:27:18.640+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652424329.parquet -> @accounts stage
+[2025-10-17T16:27:18.712+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652635795.parquet -> @accounts stage
+[2025-10-17T16:27:18.787+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652760229.parquet -> @accounts stage
+[2025-10-17T16:27:18.856+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175652843118.parquet -> @accounts stage
+[2025-10-17T16:27:18.929+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175654073250.parquet -> @accounts stage
+[2025-10-17T16:27:18.999+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175654184271.parquet -> @accounts stage
+[2025-10-17T16:27:19.127+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175654286186.parquet -> @accounts stage
+[2025-10-17T16:27:19.221+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175654393294.parquet -> @accounts stage
+[2025-10-17T16:27:19.318+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/accounts_175654559333.parquet -> @accounts stage
+[2025-10-17T16:27:19.578+0000] {logging_mixin.py:188} INFO - Data loaded into accounts
+[2025-10-17T16:27:19.666+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175651176661.parquet -> @transactions stage
+[2025-10-17T16:27:19.755+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175651276725.parquet -> @transactions stage
+[2025-10-17T16:27:19.839+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175651374902.parquet -> @transactions stage
+[2025-10-17T16:27:19.917+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175651480942.parquet -> @transactions stage
+[2025-10-17T16:27:20.003+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175651942895.parquet -> @transactions stage
+[2025-10-17T16:27:20.165+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175652048398.parquet -> @transactions stage
+[2025-10-17T16:27:20.237+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653429218.parquet -> @transactions stage
+[2025-10-17T16:27:20.317+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653533231.parquet -> @transactions stage
+[2025-10-17T16:27:20.413+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653644743.parquet -> @transactions stage
+[2025-10-17T16:27:20.483+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653757523.parquet -> @transactions stage
+[2025-10-17T16:27:20.564+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653869808.parquet -> @transactions stage
+[2025-10-17T16:27:20.670+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175653978309.parquet -> @transactions stage
+[2025-10-17T16:27:20.753+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175654944600.parquet -> @transactions stage
+[2025-10-17T16:27:20.830+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655026798.parquet -> @transactions stage
+[2025-10-17T16:27:20.907+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655134631.parquet -> @transactions stage
+[2025-10-17T16:27:20.978+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655241968.parquet -> @transactions stage
+[2025-10-17T16:27:21.073+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655336808.parquet -> @transactions stage
+[2025-10-17T16:27:21.201+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655439468.parquet -> @transactions stage
+[2025-10-17T16:27:21.307+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655584494.parquet -> @transactions stage
+[2025-10-17T16:27:21.388+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175655991746.parquet -> @transactions stage
+[2025-10-17T16:27:21.476+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656072065.parquet -> @transactions stage
+[2025-10-17T16:27:21.568+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656182692.parquet -> @transactions stage
+[2025-10-17T16:27:21.644+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656305107.parquet -> @transactions stage
+[2025-10-17T16:27:21.724+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656413057.parquet -> @transactions stage
+[2025-10-17T16:27:21.809+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656519094.parquet -> @transactions stage
+[2025-10-17T16:27:21.882+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656821073.parquet -> @transactions stage
+[2025-10-17T16:27:21.976+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175656910624.parquet -> @transactions stage
+[2025-10-17T16:27:22.061+0000] {logging_mixin.py:188} INFO - Uploaded /tmp/minio_downloads/transactions_175657006427.parquet -> @transactions stage
+[2025-10-17T16:27:22.778+0000] {logging_mixin.py:188} INFO - Data loaded into transactions
+[2025-10-17T16:27:22.836+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-10-17T16:27:22.837+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-17T16:27:22.868+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=minio_to_snowflake_banking, task_id=load_snowflake, run_id=scheduled__2025-10-17T16:26:00+00:00, execution_date=20251017T162600, start_date=20251017T162714, end_date=20251017T162722
+[2025-10-17T16:27:22.906+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-10-17T16:27:22.926+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-17T16:27:22.928+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

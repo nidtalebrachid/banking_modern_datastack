@@ -1,0 +1,41 @@
+[2025-10-18T00:03:33.639+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-18T00:03:33.672+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: SCD2_snapshots.dbt_run_marts scheduled__2025-10-17T00:00:00+00:00 [queued]>
+[2025-10-18T00:03:33.680+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: SCD2_snapshots.dbt_run_marts scheduled__2025-10-17T00:00:00+00:00 [queued]>
+[2025-10-18T00:03:33.681+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-10-18T00:03:33.692+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_run_marts> on 2025-10-17 00:00:00+00:00
+[2025-10-18T00:03:33.700+0000] {standard_task_runner.py:64} INFO - Started process 49171 to run task
+[2025-10-18T00:03:33.703+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'SCD2_snapshots', 'dbt_run_marts', 'scheduled__2025-10-17T00:00:00+00:00', '--job-id', '611', '--raw', '--subdir', 'DAGS_FOLDER/scd_snapshots.py', '--cfg-path', '/tmp/tmp3zok68c3']
+[2025-10-18T00:03:33.706+0000] {standard_task_runner.py:91} INFO - Job 611: Subtask dbt_run_marts
+[2025-10-18T00:03:33.771+0000] {task_command.py:426} INFO - Running <TaskInstance: SCD2_snapshots.dbt_run_marts scheduled__2025-10-17T00:00:00+00:00 [running]> on host 00347d7e7df4
+[2025-10-18T00:03:33.876+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='SCD2_snapshots' AIRFLOW_CTX_TASK_ID='dbt_run_marts' AIRFLOW_CTX_EXECUTION_DATE='2025-10-17T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-17T00:00:00+00:00'
+[2025-10-18T00:03:33.878+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-18T00:03:33.893+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-18T00:03:33.894+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/banking_dbt && dbt run --select marts --profiles-dir /home/***/.dbt']
+[2025-10-18T00:03:33.904+0000] {subprocess.py:86} INFO - Output:
+[2025-10-18T00:03:36.935+0000] {subprocess.py:93} INFO - [0m00:03:36  Running with dbt=1.10.13
+[2025-10-18T00:03:38.002+0000] {subprocess.py:93} INFO - [0m00:03:38  Registered adapter: snowflake=1.10.2
+[2025-10-18T00:03:38.590+0000] {subprocess.py:93} INFO - [0m00:03:38  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2025-10-18T00:03:38.591+0000] {subprocess.py:93} INFO - There are 1 unused configuration paths:
+[2025-10-18T00:03:38.592+0000] {subprocess.py:93} INFO - - models.banking_dbt.example
+[2025-10-18T00:03:38.847+0000] {subprocess.py:93} INFO - [0m00:03:38  Found 6 models, 2 snapshots, 3 sources, 492 macros
+[2025-10-18T00:03:38.850+0000] {subprocess.py:93} INFO - [0m00:03:38
+[2025-10-18T00:03:38.851+0000] {subprocess.py:93} INFO - [0m00:03:38  Concurrency: 4 threads (target='dev')
+[2025-10-18T00:03:38.853+0000] {subprocess.py:93} INFO - [0m00:03:38
+[2025-10-18T00:03:39.798+0000] {subprocess.py:93} INFO - [0m00:03:39  1 of 3 START sql table model analytics.dim_accounts ............................ [RUN]
+[2025-10-18T00:03:39.800+0000] {subprocess.py:93} INFO - [0m00:03:39  2 of 3 START sql table model analytics.dim_customers ........................... [RUN]
+[2025-10-18T00:03:39.802+0000] {subprocess.py:93} INFO - [0m00:03:39  3 of 3 START sql incremental model analytics.fact_transactions ................. [RUN]
+[2025-10-18T00:03:40.545+0000] {subprocess.py:93} INFO - [0m00:03:40  1 of 3 OK created sql table model analytics.dim_accounts ....................... [[32mSUCCESS 1[0m in 0.74s]
+[2025-10-18T00:03:40.584+0000] {subprocess.py:93} INFO - [0m00:03:40  2 of 3 OK created sql table model analytics.dim_customers ...................... [[32mSUCCESS 1[0m in 0.78s]
+[2025-10-18T00:03:41.665+0000] {subprocess.py:93} INFO - [0m00:03:41  3 of 3 OK created sql incremental model analytics.fact_transactions ............ [[32mSUCCESS 1400[0m in 1.86s]
+[2025-10-18T00:03:41.870+0000] {subprocess.py:93} INFO - [0m00:03:41
+[2025-10-18T00:03:41.872+0000] {subprocess.py:93} INFO - [0m00:03:41  Finished running 1 incremental model, 2 table models in 0 hours 0 minutes and 3.02 seconds (3.02s).
+[2025-10-18T00:03:41.944+0000] {subprocess.py:93} INFO - [0m00:03:41
+[2025-10-18T00:03:41.946+0000] {subprocess.py:93} INFO - [0m00:03:41  [32mCompleted successfully[0m
+[2025-10-18T00:03:41.947+0000] {subprocess.py:93} INFO - [0m00:03:41
+[2025-10-18T00:03:41.949+0000] {subprocess.py:93} INFO - [0m00:03:41  Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[2025-10-18T00:03:42.625+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-18T00:03:42.626+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-18T00:03:42.790+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=SCD2_snapshots, task_id=dbt_run_marts, run_id=scheduled__2025-10-17T00:00:00+00:00, execution_date=20251017T000000, start_date=20251018T000333, end_date=20251018T000342
+[2025-10-18T00:03:42.852+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-10-18T00:03:42.871+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-18T00:03:42.874+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
